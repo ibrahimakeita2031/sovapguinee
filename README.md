@@ -1,4 +1,4 @@
-# SoPAV GUINÉE — Site vitrine (structure à plat : tous les fichiers dans un seul dossier)
+# SoPAV GUINÉE — Site vitrine V1.0 (starter)
 
 ## État
 - Maquette web responsive en français et anglais.
@@ -229,3 +229,7 @@ Gestion tactile et clavier renforcée, panneau de navigation prioritaire, ancres
 
 ## V3.0.9 — Réparation menu et transitions
 Carrousel JavaScript réécrit après détection d’un bloc mal formé, navigation hamburger simplifiée et défilement natif restauré. Voir `NOTES_V3.0.9_REPARATION_MENU_TRANSITIONS.txt`.
+
+
+## V3.1.0 — Photos de terrain ajoutées
+Huit nouvelles photos fournies ont été optimisées en WebP et ajoutées au carrousel d’accueil. Voir `NOTES_V3.1.0_NOUVELLES_PHOTOS_CARROUSEL.txt`.

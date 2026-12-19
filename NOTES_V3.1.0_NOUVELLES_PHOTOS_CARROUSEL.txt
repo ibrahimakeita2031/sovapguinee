@@ -1,0 +1,14 @@
+SOPAV GUINEE V3.1.0 — AJOUT DES PHOTOS TERRAIN
+
+- Ajout des 8 photographies transmises dans le carrousel d'accueil.
+- Les photos sont converties en WebP, redimensionnées à 1200 px maximum et compressées pour réduire le poids au chargement.
+- Le carrousel comprend désormais 29 images.
+- Les textes de présentation français et anglais sont synchronisés avec les 29 diapositives.
+- Chargement différé et décodage asynchrone pour les nouvelles images.
+- Conservation des images et fonctionnalités existantes.
+- Cache CSS/JS actualisé en version 3.1.0.
+
+Vérifications :
+- JavaScript passé au contrôle syntaxique Node.
+- 29 images et 29 légendes françaises/anglaises.
+- Archive ZIP contrôlée.
