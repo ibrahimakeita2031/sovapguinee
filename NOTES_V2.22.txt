@@ -1,0 +1,12 @@
+SOPAV GUINEE — V2.22
+Finition mobile : bloc de presentation et barre de navigation
+
+- Bloc de presentation recompose en deux colonnes : logo a gauche, titre et zone d'intervention a droite.
+- Tailles et espacements ajustes pour eviter les retours de ligne maladroits sur petits telephones.
+- Barre de navigation inferieure rendue translucide avec flou et ombre legere.
+- Marges de defilement augmentees pour eviter que la barre fixe masque la fin du bloc Vision / Mission / Valeurs.
+- Zone de securite basse prise en compte.
+- Aucun changement HTML, JavaScript, Firebase, Firestore, Authentication, Storage ou donnees.
+
+Fichier modifie : styles.css
+Base : SOPAV GUINEE V2.21.

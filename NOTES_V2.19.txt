@@ -1,0 +1,12 @@
+SoPAV GUINÉE V2.19 — intégration de la maquette mobile
+
+- En-tête mobile compact, menu plus accessible et identité verte/blanche conservée.
+- Bannière d'accueil raccourcie, texte mieux hiérarchisé et actions tactiles élargies.
+- Tuiles d'activités plus lisibles avec descriptifs visibles.
+- Catalogue mobile en deux colonnes, photos plus hautes, recherche et filtres tactiles.
+- Galerie palmier à huile optimisée pour les écrans étroits.
+- Vidéos présentées en cartes horizontales à défilement tactile.
+- Contact retravaillé avec visuel agricole, formulaire blanc et champs confortables.
+- Barre de navigation inférieure agrandie et respect des zones de sécurité mobiles.
+- Fonctionnalités métier, HTML des formulaires, scripts Firebase, règles Firestore et administration conservés.
+- Aucun prix, disponibilité ou renseignement commercial n'a été inventé.

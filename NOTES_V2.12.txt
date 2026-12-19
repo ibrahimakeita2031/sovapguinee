@@ -1,0 +1,10 @@
+SoPAV GUINÉE V2.12 — CARROUSEL ANIMÉ DE LA BANNIÈRE
+
+- Bannière d’accueil transformée en carrousel photo de 6 visuels agricoles.
+- Transition douce en fondu avec léger effet de zoom.
+- Défilement automatique toutes les 5,2 secondes.
+- Six indicateurs cliquables pour choisir directement une image.
+- Pause au survol et lorsque le visiteur utilise le clavier dans la bannière.
+- Adaptation aux petits écrans et conservation du texte/boutons de la bannière.
+- Respect de la préférence système de réduction des animations.
+- Les images restent locales au site et sont chargées en différé, sauf la première.

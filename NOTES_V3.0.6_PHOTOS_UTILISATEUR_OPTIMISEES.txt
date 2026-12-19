@@ -1,0 +1,14 @@
+SOPAV GUINEE V3.0.6 — PHOTOS FOURNIES ET OPTIMISEES
+
+- Intégration de 8 photographies fournies par l'utilisateur dans le carrousel principal.
+- Les 8 photos ont été converties en WebP, redimensionnées à une largeur/hauteur maximale de 1200 px et compressées en qualité 78.
+- Taille totale des originaux : 3,50 Mo environ.
+- Taille totale des WebP optimisés : 1,25 Mo environ (réduction d'environ 64 %).
+- Carrousel principal : 22 images au total.
+- Chaque nouvelle image dispose d'un titre et d'un descriptif FR/EN synchronisés.
+- Navigation automatique et points de navigation générés à partir du nombre d'images.
+- Les photos originales ne sont pas remplacées ; les versions optimisées sont ajoutées comme nouveaux fichiers.
+- Aucun formulaire ou service Firebase n'a été modifié.
+
+Contrôles : syntaxe JS vérifiée, présence des 22 images contrôlée, archive ZIP testée.
+À vérifier après déploiement : rendu réel, cadrage sur mobile et fluidité selon le réseau.

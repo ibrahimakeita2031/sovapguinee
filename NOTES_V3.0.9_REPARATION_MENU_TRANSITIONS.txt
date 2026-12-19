@@ -1,0 +1,25 @@
+SOPAV GUINEE V3.0.9 — REPARATION MENU ET TRANSITIONS
+
+Diagnostic de la V3.0.8 :
+- Le bloc du carrousel JavaScript était mal formé : une déclaration de sélecteur avait absorbé le début du tableau de textes, et le tableau de textes contenait des éléments dupliqués.
+- Cette erreur pouvait interrompre l'initialisation du carrousel et d'autres interactions de la page.
+- La gestion personnalisée des clics sur les liens d'ancre était inutilement complexe et pouvait perturber la navigation native.
+
+Corrections :
+- Réécriture complète et propre de l'initialisation du carrousel.
+- 22 images et 22 textes synchronisés, en français et anglais.
+- Points de navigation générés et cliquables.
+- Défilement automatique avec pause au survol/focus et respect de la préférence de réduction des animations.
+- Menu hamburger simplifié : ouverture/fermeture, fermeture après sélection, clic extérieur et touche Échap.
+- Les liens d'ancre conservent leur navigation native et leur défilement fluide.
+- Priorité CSS et zones tactiles renforcées pour le bouton et le panneau du menu.
+- Attribut type=button ajouté au hamburger.
+- Cache CSS/JS actualisé en version 3.0.9.
+
+Contrôles :
+- Syntaxe JavaScript vérifiée avec Node.
+- Un seul gestionnaire hamburger et une seule initialisation de carrousel.
+- Les 9 ancres du menu sont présentes.
+- Archive ZIP testée.
+Limite :
+- Le test tactile réel doit être effectué dans le navigateur du téléphone après remplacement de l'ancienne version et rechargement complet.

@@ -1,0 +1,9 @@
+SoPAV GUINEE V2.13 — Maquette graphique de la vidéothèque
+
+- Refonte visuelle de la section « Vidéos et conseils agricoles ».
+- Grille responsive de six cartes illustrées : palmier à huile, riziculture, maïs, élevage bovin, mécanisation et formation.
+- Miniatures issues des images locales du projet, boutons de lecture visuels et catégories.
+- Les cartes de démonstration ouvrent des recherches YouTube thématiques ; elles ne prétendent pas être des vidéos officielles de SoPAV.
+- Les vidéos YouTube publiées dans Firestore continuent d'être affichées dynamiquement par la fonction existante.
+- Note de transparence ajoutée à la page pour distinguer les thèmes de démonstration des vidéos publiées.
+- Design responsive et prise en compte de prefers-reduced-motion.

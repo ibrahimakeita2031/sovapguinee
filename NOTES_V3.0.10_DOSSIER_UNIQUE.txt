@@ -1,0 +1,7 @@
+SOPAV GUINEE V3.0.10 — DOSSIER UNIQUE
+
+- Tous les fichiers sont désormais dans un seul dossier (plus de sous-dossiers js/ ni assets/).
+- Chemins mis à jour dans index.html, admin.html, styles.css, app.js, firebase.js, vercel.json.
+- Les anciennes valeurs « assets/xxx.webp » enregistrées dans Firestore restent acceptées.
+- Règle de cache Vercel des images basée sur l'extension (webp, png, jpg, svg).
+- Si vous aviez un dossier documents/, placez-le à côté de index.html comme avant.

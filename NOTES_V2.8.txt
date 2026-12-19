@@ -1,0 +1,20 @@
+SoPAV GUINÉE — V2.8 OPTIMISATION PHOTOS & DESIGN
+Date : 18 décembre 2026
+
+PERFORMANCES
+- Toutes les images locales JPG/PNG/WebP ont été normalisées en WebP optimisé.
+- Dimensions plafonnées à 1600 × 1200 px sans agrandissement.
+- Compression WebP qualité 79, méthode 6.
+- Références HTML/CSS/JS mises à jour vers les nouveaux fichiers .webp.
+- Préchargement de l’image principale (hero) et décodage asynchrone des images HTML.
+- Images originales lourdes retirées de l’archive de production après conversion.
+
+DESIGN
+- Finition premium : ombres douces, cartes arrondies, transitions discrètes, états focus accessibles.
+- Amélioration du catalogue, des filtres, des fiches produits et de la galerie palmier.
+- Harmonisation de l’espace d’administration.
+- Respect de l’identité verte, orange et blanche de SoPAV GUINÉE.
+
+ARCHITECTURE
+- Frontend statique Vercel, code GitHub, Firebase Authentication et Cloud Firestore.
+- Aucune configuration Firebase réelle ni déploiement en ligne effectué.

@@ -1,0 +1,9 @@
+SoPAV GUINEE V2.16 — Fluidité & performances
+- Transitions d'interface harmonisées avec courbes d'accélération douces.
+- Défilement horizontal plus naturel sur mobile, avec inertie tactile et arrêt aux cartes.
+- Animations décoratives permanentes des miniatures vidéo désactivées pour réduire la charge GPU.
+- Défilement automatique des vidéos ralenti légèrement pour une lecture plus confortable.
+- Optimisations de rendu (backface-visibility, translateZ, will-change ciblé).
+- Respect de prefers-reduced-motion pour les personnes qui désactivent les animations.
+- Navigation et défilement doux avec marges adaptées aux en-têtes fixes.
+- Les fonctions, données et paramètres Firebase existants sont conservés.

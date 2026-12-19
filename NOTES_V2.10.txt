@@ -1,0 +1,10 @@
+SOPAV GUINEE — VERSION 2.10
+
+NOUVEAUTES
+- Galerie agricole transformee en carrousel horizontal de 28 photographies.
+- Ajout de 9 visuels WebP : plants de palmier, plantation, regimes, cocotier, riz, mais, elevage, accompagnement agricole et mecanisation.
+- Navigation precedent/suivant, compteur d'images, defilement automatique doux, glissement tactile et clavier.
+- Pause du defilement automatique au survol, au focus et lorsque la page est masquee.
+- Respect de prefers-reduced-motion et adaptation mobile.
+
+Les photos illustrent les filieres agricoles et ne garantissent pas la disponibilite commerciale.

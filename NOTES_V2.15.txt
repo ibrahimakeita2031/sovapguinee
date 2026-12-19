@@ -1,0 +1,7 @@
+SoPAV GUINEE — V2.15 EXPERIENCE MOBILE PREMIUM
+
+- Refonte mobile basée sur la maquette validée : en-tête compact et collant, menu mobile lisible, bannière photo immersive et boutons d’action tactiles.
+- Accès rapide en six tuiles, activités en deux colonnes et catalogue compact en deux colonnes avec filtres horizontaux tactiles.
+- Galerie palmier à huile optimisée pour smartphone, cartes vidéo en carrousel horizontal et navigation fixe inférieure : Accueil, Activités, Produits, Vidéos, Contact.
+- Espacements, typographies, champs et zones tactiles adaptés aux petits écrans; prise en charge des zones de sécurité Android/iOS et de la préférence de réduction des animations.
+- La version ordinateur, les fonctions Firebase existantes, les données et les images sont conservées. Aucun déploiement n’a été effectué.

@@ -1,0 +1,10 @@
+SoPAV GUINEE V2.11 — VIDEOTHEQUE YOUTUBE
+
+- Nouvelle section publique Conseils agricoles en vidéo.
+- Cartes YouTube avec miniature, titre, catégorie et description.
+- Lecture à la demande via lecteur youtube-nocookie.com (pas de chargement iframe avant clic).
+- Administration Firebase : ajouter, modifier, publier, dépublier et supprimer des vidéos dans publicContent/videos/items.
+- URL acceptée : youtube.com/watch?v=..., youtu.be/..., youtube.com/shorts/... ou /embed/....
+- Les vidéos ne sont pas préremplies : SoPAV doit fournir/valider les liens YouTube officiels avant publication.
+- Les règles Firestore existantes publicContent autorisent déjà la lecture des éléments publiés et les écritures admin.
+- Aucun compte YouTube n'est créé et aucune vidéo n'est téléversée sur YouTube par cette version.

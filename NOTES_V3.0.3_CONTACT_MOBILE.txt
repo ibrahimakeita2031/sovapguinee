@@ -1,0 +1,11 @@
+SOPAV GUINEE V3.0.3 — CORRECTION CONTACT MOBILE
+
+- Augmentation de la zone de sécurité en bas de page pour ne pas masquer le consentement ni le bouton d'envoi.
+- Espacement du formulaire avant la navigation fixe.
+- Case de consentement alignée et dimensionnée pour le tactile.
+- Bouton d'envoi pleine largeur avec hauteur confortable.
+- Masquage temporaire du dock mobile lorsque le focus est dans le formulaire (clavier ouvert), sur les navigateurs compatibles avec :has().
+- Respect de la zone système Android/iOS via env(safe-area-inset-bottom).
+
+Aucune modification du traitement des demandes ou des règles Firebase.
+À tester sur un vrai téléphone Android/iOS, notamment l'ouverture/fermeture du clavier et l'envoi.

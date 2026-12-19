@@ -1,0 +1,14 @@
+SOPAV GUINEE V3.0.8 — CORRECTION MENU HAMBURGER
+
+- Refonte de la gestion d'ouverture/fermeture du menu mobile.
+- Gestion tactile avec preventDefault/stopPropagation sur le bouton.
+- Gestion des clics sur les liens du menu via délégation d'événement.
+- Fermeture du menu après navigation, clic extérieur ou touche Échap.
+- Mise à jour de aria-expanded et aria-label pour l'accessibilité.
+- CSS mobile renforcé : z-index, pointer-events, zones tactiles, panneau déroulant.
+- Priorité de superposition du header/menu au-dessus du contenu et des carrousels.
+- Cache busting CSS et JS mis à jour en version 3.0.8.
+- Les 9 destinations du menu ont été vérifiées : toutes les ancres existent dans index.html.
+
+Contrôles : node --check réussi, ancres du menu vérifiées, archive ZIP testée.
+À tester sur le téléphone : ouverture, sélection de chaque rubrique, fermeture extérieure et touche Échap.

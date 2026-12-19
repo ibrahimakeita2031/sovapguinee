@@ -1,0 +1,10 @@
+SoPAV GUINÉE V2.18 — Mise en conformité avec le cahier des charges
+
+- Ajout : Vision/Mission/Valeurs, Témoignages, liste des Partenaires, Documents à télécharger, Newsletter, localisation, bouton WhatsApp, réseaux sociaux réels (js/site-config.js).
+- Demande de devis en ligne (produit, quantité, localité, téléphone) ; correction du préremplissage de l’objet depuis un produit.
+- Traduction FR/EN complète (js/i18n.js) ; le HTML est la source du français.
+- Texte interne « cahier des charges » retiré du contenu public ; téléphone fictif masqué tant qu’il n’est pas fourni.
+- Administration : partenaires, témoignages, documents, abonnés newsletter (liste + export CSV), champs de devis dans les demandes.
+- Règles Firestore : champs de devis, collection newsletterSubscribers, createdAt == request.time.
+- SEO : canonical, Open Graph, JSON-LD, robots.txt, sitemap.xml. En-têtes de sécurité (Vercel et Firebase).
+- Redéployer les règles : firebase deploy --only firestore:rules (ou copier firestore.rules dans la console).

@@ -1,0 +1,8 @@
+SoPAV GUINEE V2.9 — VISUELS PHOTOGRAPHIQUES
+
+- Aucun fichier SVG n'etait present dans V2.8.
+- Remplacement des pictogrammes symboliques et emojis illustratifs par des photos agricoles WebP.
+- Ajout de 9 images WebP issues d'une planche photographique generee : plants, plantation, fruits de palmier, cocotier, riz, mais, elevage, sol et mecanisation.
+- Les visuels d'activites deja photographiques sont conserves.
+- Mise a jour du cache CSS et des regles de cache des images.
+- Responsive mobile et desktop conserve.

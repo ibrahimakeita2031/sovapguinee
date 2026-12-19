@@ -1,0 +1,16 @@
+SOPAV GUINEE V3.0.7 — OPTIMISATION GLOBALE DES IMAGES
+
+- Optimisation de 59 images du dossier assets.
+- Conversion/normalisation en WebP optimisé.
+- Photographies redimensionnées à 900 px maximum sur le grand côté.
+- Logos et icônes limités à 600 px maximum.
+- Compression WebP qualité 48, méthode 6.
+- Taille totale avant : 8 236 610 octets (environ 7,86 Mio).
+- Taille totale après : 3 334 112 octets (environ 3,18 Mio).
+- Réduction totale : environ 59,5 %.
+- Les noms de fichiers sont conservés afin de ne pas casser les références HTML/CSS/JS.
+- Les dimensions/proportions sont conservées, transparence préservée lorsque présente.
+- Aucun formulaire, script Firebase ou contenu fonctionnel n'a été modifié.
+
+Contrôles : syntaxe JavaScript vérifiée, références locales d'images vérifiées, archive ZIP testée.
+À vérifier sur navigateur : netteté sur les écrans haute densité et qualité visuelle des photos après compression.

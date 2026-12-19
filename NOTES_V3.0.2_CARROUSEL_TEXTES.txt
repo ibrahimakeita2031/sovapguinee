@@ -1,0 +1,11 @@
+SOPAV GUINEE V3.0.2 — CARROUSEL A TEXTES VARIABLES
+
+Chaque visuel de la bannière d’accueil possède son propre titre et son propre texte.
+Six thèmes : présentation générale, cultures vivrières, plants de palmier à huile, élevage bovin, mécanisation et riziculture.
+Le texte change avec l’image, automatiquement ou via les points de navigation.
+Les textes sont disponibles en français et en anglais et suivent le sélecteur de langue.
+Les boutons d’action principaux conservent leurs destinations.
+Les autres sections et fonctions sont conservées.
+
+Contrôles : syntaxe JavaScript et intégrité ZIP.
+À tester sur navigateur réel : rendu mobile/desktop, chargement des images et changement de langue.

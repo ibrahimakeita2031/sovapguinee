@@ -1,0 +1,11 @@
+SOPAV GUINEE — V2.20
+Amelioration de la lisibilite Desktop et Mobile
+
+- Renforcement de la hierarchie typographique sur ordinateur : titres principaux, titres de sections, cartes produits, descriptions, navigation, boutons et pied de page.
+- Ajustement des tailles de texte sur mobile et petits ecrans pour une lecture plus confortable.
+- Conservation des couleurs, images, structure, navigation et composants existants.
+- Aucun changement apporte aux scripts JavaScript, a Firebase, Firestore, Authentication, Storage ou aux donnees.
+- Les regles sont ajoutees en surcharge CSS pour faciliter le retour arriere et la maintenance.
+
+Fichier modifie : styles.css
+Version precedente conservee dans l'archive de depart.

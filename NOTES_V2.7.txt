@@ -1,0 +1,34 @@
+SoPAV GUINÉE — V2.7 CATALOGUE PHOTOS & ADMINISTRATION
+Date : 18 décembre 2026
+
+NOUVEAUTÉS
+- Intégration de 10 photographies originales reçues de SoPAV GUINÉE.
+- Conversion des photographies en WebP optimisé (dossier assets/).
+- Galerie responsive de la filière palmier à huile et cocotier complémentaire.
+- Catalogue public : les produits publiés dans Firestore apparaissent dans la grille Produits agricoles.
+- Recherche et filtres appliqués aux fiches du catalogue, y compris aux produits publiés depuis l'administration.
+- Espace admin : ajout, modification, publication/dépublication et suppression de produits et actualités.
+- Sélecteur d'images locales, aperçu de l'image, URL externe facultative.
+- Catégories normalisées : plants, vivriers, fruitiers, élevage, transformés.
+
+ARCHITECTURE CONSERVÉE
+- Frontend statique : Vercel.
+- Dépôt et versions : GitHub.
+- Authentification : Firebase Authentication (e-mail/mot de passe).
+- Données : Cloud Firestore.
+- Cible de départ : Firebase Spark.
+- Images : fichiers statiques du dossier assets/ pour éviter de dépendre de Firebase Storage.
+
+AVANT MISE EN LIGNE
+1. Compléter firebase-config.js avec la configuration Web du vrai projet Firebase.
+2. Activer l'authentification e-mail/mot de passe.
+3. Déployer firestore.rules.
+4. Créer le compte admin dans Firebase Authentication puis créer adminUsers/{UID} avec active=true dans Firestore.
+5. Tester la connexion admin, les droits, les formulaires et le rendu mobile sur le vrai projet.
+6. Importer le dossier du projet dans GitHub puis connecter le dépôt à Vercel.
+
+LIMITES À CONNAÎTRE
+- Cette archive est prête pour configuration et tests ; elle n'est pas connectée à un projet Firebase réel car les identifiants de projet ne sont pas fournis.
+- Aucun prix, stock, variété, âge de plant ou volume n'a été inventé.
+- Les images ajoutées après cette version devront être ajoutées dans assets/ puis déployées ; l'envoi direct d'images depuis l'administration n'est pas activé.
+- Les demandes de contact et les contenus publics nécessitent une configuration Firebase réelle pour fonctionner en ligne.

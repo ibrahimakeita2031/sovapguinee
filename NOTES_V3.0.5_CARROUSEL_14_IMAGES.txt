@@ -1,0 +1,12 @@
+SOPAV GUINEE V3.0.5 — CARROUSEL 14 VISUELS
+
+- Bannière d'accueil enrichie à 14 photographies agricoles distinctes déjà présentes dans les ressources du site.
+- Thèmes : agriculture générale, cultures vivrières, palmier à huile, élevage, mécanisation, riz, maïs, cocotier, pépinière, récolte, accompagnement et formation.
+- Chaque image dispose de son titre et de son descriptif propres, en français et en anglais.
+- Les indicateurs sont générés automatiquement selon le nombre réel d'images.
+- Rotation automatique conservée, ainsi que la navigation tactile par indicateurs.
+- Les images non initiales utilisent le chargement différé.
+- Aucun service Firebase, formulaire ou contenu commercial n'a été modifié.
+
+Contrôles : archive ZIP vérifiée et syntaxe JavaScript contrôlée.
+À faire après déploiement : essai visuel sur mobile/ordinateur et vérification de la qualité/cadrage des 14 photos.

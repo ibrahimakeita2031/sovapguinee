@@ -1,0 +1,15 @@
+SOPAV GUINEE V3.0.4 — FORMULAIRE CONTACT PREMIUM
+
+Améliorations visuelles CSS uniquement :
+- Carte formulaire avec fond blanc doux, bordure fine, ombre légère et liseré vert/orange.
+- Champs plus modernes, confortables et cohérents sur mobile et ordinateur.
+- États focus accessibles et visibles.
+- Sélecteur avec flèche graphique intégrée en CSS.
+- Bloc devis mieux différencié.
+- Case de consentement personnalisée et plus facile à utiliser.
+- Bouton d'envoi orange avec relief et états interactifs.
+- Messages de statut présentés dans une zone discrète.
+- Adaptation responsive et respect de prefers-reduced-motion.
+
+Aucun champ, identifiant, nom de champ, destination de formulaire ou logique Firebase n'a été modifié.
+Test visuel réel sur navigateur et test d'envoi Firebase encore nécessaires.

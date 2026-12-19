@@ -1,0 +1,11 @@
+SoPAV GUINEE V2.17 — Finition premium des pages et bordures
+
+- Harmonisation des bordures et rayons des cartes, formulaires, filtres et blocs de contenu.
+- Hiérarchie visuelle renforcée par séparateurs de sections discrets vert/orange.
+- États hover, focus clavier et focus-within plus lisibles.
+- Champs de formulaire avec focus accessible et contour doux.
+- Ombres et reliefs modérés pour une interface plus soignée.
+- Adaptation des finitions sur mobile, sans modifier les fonctionnalités métier.
+- Respect de prefers-reduced-motion.
+
+Backend Firebase et règles métier conservés. Aucun déploiement distant effectué.

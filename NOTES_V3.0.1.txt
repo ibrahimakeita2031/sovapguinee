@@ -1,0 +1,29 @@
+SoPAV GUINEE — V3.0.1 (première passe de fiabilisation)
+
+BASE
+- Code source conservé depuis la base V2.22.
+- Aucune collection existante supprimée et aucune migration de données exécutée.
+
+CORRECTIONS IMPLEMENTEES
+1. Initialisation Firebase : réutilisation de l'application Firebase par défaut si elle existe déjà et contrôle du champ authDomain.
+2. Formulaire de contact : ajout d'un champ piège anti-robots (honeypot) et rejet silencieux des soumissions qui le remplissent.
+3. Firestore Rules : autorisation du champ honeypot uniquement lorsqu'il est vide, tout en conservant les validations et l'accès admin existants.
+4. Newsletter : normalisation de l'adresse e-mail et identifiant déterministe SHA-256 afin d'éviter plusieurs documents pour la même adresse.
+5. Exports CSV : neutralisation des cellules pouvant être interprétées comme formules par Excel ou un tableur compatible.
+6. Cache navigateur : version des ressources HTML portée à 3.0.1.
+
+A TESTER AVANT PRODUCTION
+- Renseigner les vraies valeurs Firebase dans firebase-config.js.
+- Publier les règles Firestore mises à jour.
+- Tester création et traitement d'une demande depuis le site.
+- Tester newsletter avec une nouvelle adresse puis avec la même adresse.
+- Tester accès admin avec un compte provisionné dans adminUsers/{uid} et un compte non autorisé.
+- Tester export CSV avec des valeurs commençant par =, +, - ou @.
+- Vérifier le fonctionnement depuis un téléphone Android et un ordinateur.
+
+LIMITES CONNUES
+- La configuration Firebase de l'archive est toujours un modèle : aucun projet réel n'est configuré.
+- Le honeypot est une protection légère, pas un service anti-bot avancé ni une limitation de débit côté serveur.
+- Aucune fonction Cloud Functions, aucun paiement, aucun téléversement Storage et aucun CRM complet n'ont été ajoutés dans cette passe.
+- Les règles doivent être testées avec Firebase Emulator Suite avant publication.
+- La newsletter utilise un document par adresse ; une tentative de réinscription peut afficher un message indiquant que l'adresse existe déjà ou que les règles ont refusé la requête.

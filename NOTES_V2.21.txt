@@ -1,0 +1,13 @@
+SOPAV GUINEE — V2.21
+Amelioration du bloc Vision / Mission / Valeurs
+
+- Cartes plus structurees et elegantes, avec bordures douces et ombres legeres.
+- Icones plus visibles et couleurs distinctes pour Vision, Mission et Valeurs.
+- Titres et paragraphes agrandis pour une lecture confortable.
+- Liste des valeurs avec reperes visuels de validation.
+- Disposition en trois colonnes sur desktop et en cartes empilees sur mobile.
+- Animations discretes avec prise en charge de prefers-reduced-motion.
+- Aucun changement HTML, JavaScript, Firebase, Firestore, Authentication, Storage ou donnees.
+
+Fichier modifie : styles.css
+Base : SOPAV GUINEE V2.20.
