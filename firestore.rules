@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/adminUsers/$(request.auth.uid)) && get(/databases/$(database)/documents/adminUsers/$(request.auth.uid)).data.active == true;
+    }
+
+    // Les comptes administrateurs sont provisionnés manuellement par le propriétaire
+    // du projet dans la console Firebase. Aucun utilisateur ne peut s'ajouter lui-même.
+    match /adminUsers/{uid} {
+      allow get: if signedIn() && request.auth.uid == uid;
+      allow list, create, update, delete: if false;
+    }
+
+    // Demandes publiques (contact et devis) : création limitée ; lecture et traitement réservés aux admins.
+    match /contactRequests/{requestId} {
+      allow create: if request.resource.data.keys().hasAll(['name','email','subject','message','privacyConsent','createdAt','status'])
+        && request.resource.data.keys().hasOnly(['name','email','subject','message','privacyConsent','createdAt','status','phone','product','quantity','locality','language','website'])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 2 && request.resource.data.name.size() <= 120
+        && request.resource.data.email is string && request.resource.data.email.size() <= 254
+        && request.resource.data.subject is string && request.resource.data.subject.size() <= 120
+        && request.resource.data.message is string && request.resource.data.message.size() >= 5 && request.resource.data.message.size() <= 5000
+        && request.resource.data.privacyConsent == true
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.status == 'nouvelle'
+        && (!('website' in request.resource.data) || (request.resource.data.website is string && request.resource.data.website == ''))
+        && (!('phone' in request.resource.data) || (request.resource.data.phone is string && request.resource.data.phone.size() <= 40))
+        && (!('product' in request.resource.data) || (request.resource.data.product is string && request.resource.data.product.size() <= 120))
+        && (!('quantity' in request.resource.data) || (request.resource.data.quantity is string && request.resource.data.quantity.size() <= 60))
+        && (!('locality' in request.resource.data) || (request.resource.data.locality is string && request.resource.data.locality.size() <= 120))
+        && (!('language' in request.resource.data) || request.resource.data.language in ['fr','en']);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Abonnés à la newsletter : inscription publique (création seule) ; lecture et suppression réservées aux admins.
+    match /newsletterSubscribers/{subscriberId} {
+      allow create: if request.resource.data.keys().hasAll(['email','consent','language','createdAt'])
+        && request.resource.data.keys().hasOnly(['email','consent','language','createdAt'])
+        && request.resource.data.email is string && request.resource.data.email.size() <= 254
+        && request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
+        && request.resource.data.consent == true
+        && request.resource.data.language in ['fr','en']
+        && request.resource.data.createdAt == request.time;
+      allow read, delete: if isAdmin();
+      allow update: if false;
+    }
+
+    // Contenus publics (products, news, videos, partners, testimonials, documents) :
+    // seuls les documents publiés sont visibles sans connexion.
+    match /publicContent/{contentType}/items/{itemId} {
+      allow read: if (resource.data.published == true) || isAdmin();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Refus par défaut pour toutes les autres données.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
