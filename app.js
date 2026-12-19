@@ -157,7 +157,14 @@ $('#year') && ($('#year').textContent=new Date().getFullYear());
     ['La richesse des fruits du palmier','Découvrir les fruits et les récoltes de la filière.'],
     ['Préparation et conditionnement des semences','Des semences préparées pour la production de plants.'],
     ['Des plants de palmier en pépinière','Des jeunes plants pour vos projets de plantation.'],
-    ['Des régimes au cœur de la plantation','Des images de terrain au plus près des producteurs.']
+    ['Un accompagnement au cœur de la pépinière', 'Nos équipes suivent les plants et accompagnent les producteurs sur le terrain.'],
+    ['Une pépinière riche en jeunes plants', 'Des plants élevés avec soin pour soutenir vos projets agricoles.'],
+    ['Valoriser aussi la filière cocotier', 'Découvrez le potentiel des cultures de cocotiers et de leurs récoltes.'],
+    ['Le travail quotidien en pépinière', 'Le soin apporté aux plants contribue à préparer les plantations de demain.'],
+    ['Des jeunes plants pour diversifier les cultures', 'La germination et la pépinière ouvrent la voie à de nouveaux projets agricoles.'],
+    ['La production de palmier à huile', 'Des images de terrain au cœur de la filière palmier à huile.'],
+    ['Des plants vigoureux en pépinière', 'Une sélection de plants pour accompagner les exploitations agricoles.'],
+    ['Des récoltes au cœur de la plantation', 'Mettre en valeur les régimes et le potentiel agricole de la Guinée.']
   ];
   const enCaptions = [
     ['Productive and sustainable agriculture for Guinea','Animal and crop production, farmer support and local development.'],
@@ -181,7 +188,14 @@ $('#year') && ($('#year').textContent=new Date().getFullYear());
     ['The value of oil palm fruits','Discover the fruits and harvests of this value chain.'],
     ['Seed preparation and packaging','Seeds prepared for seedling production.'],
     ['Oil palm seedlings in the nursery','Young plants for your plantation projects.'],
-    ['Bunches at the heart of the plantation','Field images close to the producers.']
+    ['Support at the heart of the nursery', 'Our teams monitor seedlings and support farmers in the field.'],
+    ['A nursery full of young plants', 'Carefully grown seedlings to support your agricultural projects.'],
+    ['Adding value to coconut farming', 'Discover the potential of coconut crops and harvests.'],
+    ['Daily work in the nursery', "Careful seedling management helps prepare tomorrow's plantations."],
+    ['Young plants to diversify crops', 'Germination and nursery work open the way to new agricultural projects.'],
+    ['Oil palm production', 'Field images from the heart of the oil palm value chain.'],
+    ['Healthy seedlings in the nursery', 'Selected plants to support agricultural operations.'],
+    ['Harvests at the heart of the plantation', "Showcasing bunches and Guinea's agricultural potential."]
   ];
   const dots = slides.map((slide, index) => {
     const button = document.createElement('button');
@@ -326,15 +340,6 @@ const CATEGORY_LABELS = { plants: 'Plants & pépinières', vivriers: 'Cultures v
 const DOC_LABELS = { 'fiche-technique': 'doc_sheet', presentation: 'doc_pres', administratif: 'doc_admin', autre: 'doc_other' };
 const publicData = { products: [], news: [], videos: [], partners: [], testimonials: [], documents: [] };
 let publicLoaded = false;
-// Images locales : fichier à la racine du site (l'ancien préfixe « assets/ » reste accepté).
-function localOrSafeUrl(value) {
-  if (!value) return '';
-  const v = String(value);
-  if (v.startsWith('assets/')) return v.slice(7);
-  if (/^[\w.-]+\.(webp|png|jpe?g|svg)$/i.test(v)) return v;
-  return safeUrl(v);
-}
-
 function safeUrl(value) {
   const raw = String(value || '').trim(); if (!raw) return '';
   try { const u = new URL(raw, location.href); return ['http:', 'https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; }
@@ -345,7 +350,7 @@ const label = fr => currentLang === 'en' && enText[fr] ? enText[fr] : fr;
 function contentCard(item, type = 'news') {
   const card = el('article', type === 'products' ? 'catalogue-card' : 'public-content-card');
   if (type === 'products') card.dataset.category = item.category || 'plants';
-  const imageUrl = localOrSafeUrl(item.imageUrl);
+  const imageUrl = item.imageUrl && (item.imageUrl.startsWith('') ? item.imageUrl : safeUrl(item.imageUrl));
   if (imageUrl) { const image = el('img', type === 'products' ? 'catalogue-photo' : ''); image.src = imageUrl; image.alt = item.title || ''; image.loading = 'lazy'; image.onerror = () => image.remove(); card.append(image); }
   const body = el('div', 'public-content-card-body');
   if (item.category) body.append(el('small', '', label(CATEGORY_LABELS[item.category] || item.category)));
@@ -364,7 +369,7 @@ function contentCard(item, type = 'news') {
 function partnerCard(item) {
   const url = safeUrl(item.linkUrl);
   const card = el(url ? 'a' : 'div', 'partner-card'); if (url) { card.href = url; card.target = '_blank'; card.rel = 'noopener'; }
-  const logo = localOrSafeUrl(item.imageUrl);
+  const logo = item.imageUrl && (item.imageUrl.startsWith('') ? item.imageUrl : safeUrl(item.imageUrl));
   if (logo) { const img = el('img'); img.src = logo; img.alt = item.title || ''; img.loading = 'lazy'; img.onerror = () => img.remove(); card.append(img); }
   card.append(el('strong', '', item.title || '')); if (item.description) card.append(el('small', '', item.description)); return card;
 }
